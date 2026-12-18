@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F7F9F7"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SMART GROCERY"
+        android:textColor="#238636"
+        android:textStyle="bold"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="♫"
+        android:textSize="88sp"
+        android:textColor="#238636" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:text="Grocery Music"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#202820" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Enjoy music while you shop"
+        android:textSize="16sp"
+        android:textColor="#687568" />
+
+    <TextView
+        android:id="@+id/textMusicStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="Music stopped"
+        android:textSize="15sp"
+        android:textColor="#238636" />
+
+    <Button
+        android:id="@+id/buttonPlayMusic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="▶ Play Music"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#238636" />
+
+    <Button
+        android:id="@+id/buttonPauseMusic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ⅱ Pause Music"
+        android:backgroundTint="#DCEBDD"
+        android:textColor="#17652A" />
+
+    <Button
+        android:id="@+id/buttonStopMusic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="■ Stop Music"
+        android:backgroundTint="#E8EAE8"
+        android:textColor="#202820" />
+
+</LinearLayout>
